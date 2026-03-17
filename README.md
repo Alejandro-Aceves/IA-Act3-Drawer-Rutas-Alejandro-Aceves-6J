@@ -10,3 +10,13 @@ Podrias generar codigo para unas pantallas de dart por favor. Serian 4 pantallas
 
 ![alt text](image.png)
 ![alt text](image-1.png)
+<img width="1226" height="793" alt="image" src="https://github.com/user-attachments/assets/65eded14-7197-4d80-b2c1-d4793bbd1290" />
+<img width="1227" height="797" alt="image" src="https://github.com/user-attachments/assets/49e41292-b973-42b0-b1e6-736b60b02283" />
+
+### Android
+
+<img width="464" height="781" alt="image" src="https://github.com/user-attachments/assets/dd990e4a-12fe-439f-af96-0bdcf1f4b187" />
+<img width="465" height="778" alt="image" src="https://github.com/user-attachments/assets/c8b5c7eb-ba91-4cd5-88c3-8c7f344add3f" />
+<img width="485" height="778" alt="image" src="https://github.com/user-attachments/assets/317deef3-cc72-4191-b855-8ea7ac69a97f" />
+<img width="469" height="767" alt="image" src="https://github.com/user-attachments/assets/fca27839-7a23-476f-86b0-014df5cbf45a" />
+
